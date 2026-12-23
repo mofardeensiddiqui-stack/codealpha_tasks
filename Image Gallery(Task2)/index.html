@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FRAME — Photography Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            FRAME<span>.</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#gallery" class="nav-button">
+            Explore Collection ↗
+        </a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="small-heading">
+                ✦ THE ART OF VISUAL STORYTELLING
+            </span>
+
+            <h1>
+                Photography is<br>
+                the art of <i>seeing.</i>
+            </h1>
+
+            <p>
+                A collection of beautiful places, unforgettable
+                moments and little details that make life special.
+            </p>
+
+            <a href="#gallery" class="primary-button">
+                Explore Gallery <span>↗</span>
+            </a>
+
+            <div class="hero-stats">
+
+                <div>
+                    <h3>12+</h3>
+                    <p>Photographs</p>
+                </div>
+
+                <div>
+                    <h3>04</h3>
+                    <p>Categories</p>
+                </div>
+
+                <div>
+                    <h3>∞</h3>
+                    <p>Stories</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85"
+                alt="Beautiful mountain landscape"
+            >
+
+            <div class="image-label">
+                <span>01 / 12</span>
+                <span>THE OUTDOORS</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-top">
+
+            <div>
+                <span class="section-label">CURATED COLLECTION</span>
+
+                <h2>
+                    Selected <i>frames.</i>
+                </h2>
+            </div>
+
+            <p>
+                Every frame tells a different story.
+                Explore the collection.
+            </p>
+
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="gallery-controls">
+
+            <div class="filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    All Work
+                </button>
+
+                <button class="filter-btn" data-filter="nature">
+                    Nature
+                </button>
+
+                <button class="filter-btn" data-filter="travel">
+                    Travel
+                </button>
+
+                <button class="filter-btn" data-filter="architecture">
+                    Architecture
+                </button>
+
+                <button class="filter-btn" data-filter="people">
+                    People
+                </button>
+
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput" placeholder="Search photographs...">
+            </div>
+
+        </div>
+
+
+        <!-- IMAGE GALLERY -->
+
+        <div class="gallery-grid" id="galleryGrid">
+        </div>
+
+        <p class="empty-message" id="emptyMessage" hidden>
+            No photographs found.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=85"
+                alt="Beautiful golden sunset"
+            >
+
+        </div>
+
+        <div class="about-content">
+
+            <span class="section-label">ABOUT THE COLLECTION</span>
+
+            <h2>
+                More than just<br>
+                <i>photographs.</i>
+            </h2>
+
+            <p>
+                FRAME is a visual collection created to celebrate
+                the beauty of everyday life.
+
+                From breathtaking landscapes to architectural
+                details, every photograph captures a unique story.
+            </p>
+
+            <a href="#gallery" class="text-link">
+                Discover the collection ↗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <span class="section-label">LET'S CONNECT</span>
+
+        <h2>
+            Have a story<br>
+            worth <i>sharing?</i>
+        </h2>
+
+        <a href="mailto:hello@example.com" class="primary-button">
+            Get in touch ↗
+        </a>
+
+    </section>
+
+
+    <footer class="footer">
+
+    <a href="#" class="logo">
+        FRAME<span>.</span>
+    </a>
+
+    <p>Capturing moments. Creating memories.</p>
+
+    <div class="creator-credit">
+        Designed & Developed by
+        <strong>Mohd Fardeen</strong>
+    </div>
+
+    <a href="#home">Back to top ↑</a>
+
+    <span class="copyright">
+        © 2026 FRAME. All rights reserved.
+    </span>
+
+</footer>
+
+
+    <!-- LIGHTBOX -->
+
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">×</button>
+
+        <button class="prev-btn" id="prevBtn">‹</button>
+
+        <div class="lightbox-content">
+
+            <img src="" id="lightboxImage" alt="">
+
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <span id="lightboxCounter"></span>
+            </div>
+
+        </div>
+
+        <button class="next-btn" id="nextBtn">›</button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
